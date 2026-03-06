@@ -1,0 +1,201 @@
+id_inspecao,data,produto,fornecedor,lote,inspetor,temperatura_c,ph,resultado
+1,2024-11-23,Frango,AgroNorte,LOTE-9935,Ana Lima,3.8,6.71,Aprovado
+2,2024-02-14,Leite,TerraFértil,LOTE-1434,Carlos Silva,2.7,5.2,Aprovado
+3,2024-10-14,Soja,AgroLeste,LOTE-1106,Ana Lima,5.6,5.33,Reprovado
+4,2024-03-22,Ovos,TerraFértil,LOTE-6514,Pedro Souza,3.2,7.37,Aprovado
+5,2024-02-22,Frango,TerraFértil,LOTE-1711,Pedro Souza,8.8,6.31,Aprovado
+6,2024-08-23,Leite,AgroNorte,LOTE-6925,Carlos Silva,6.4,6.99,Reprovado
+7,2024-10-22,Soja,AgroNorte,LOTE-4814,Ana Lima,8.2,7.46,Aprovado
+8,2024-02-21,Carne Bovina,CampoVerde,LOTE-5374,Pedro Souza,3.3,5.57,Reprovado
+9,2024-12-25,Ovos,AgroNorte,LOTE-8573,Ana Lima,6.3,5.23,Aprovado com Ressalvas
+10,2024-07-13,Milho,AgroLeste,LOTE-4752,Pedro Souza,8.7,6.83,Aprovado
+11,2024-01-17,Milho,TerraFértil,LOTE-6155,Carlos Silva,3.7,7.33,Aprovado
+12,2024-04-18,Ovos,TerraFértil,LOTE-9830,Julia Mendes,3.1,4.92,Reprovado
+13,2024-05-14,Ovos,AgroLeste,LOTE-3266,Julia Mendes,4.9,7.49,Reprovado
+14,2024-09-17,Carne Bovina,AgroNorte,LOTE-7916,Carlos Silva,3.2,4.98,Aprovado
+15,2024-11-01,Frango,TerraFértil,LOTE-1188,Julia Mendes,6.2,7.41,Reprovado
+16,2024-12-14,Ovos,AgroNorte,LOTE-5808,Pedro Souza,8.1,5.52,Aprovado com Ressalvas
+17,2024-08-10,Soja,TerraFértil,LOTE-9317,Pedro Souza,9.8,6.79,Aprovado
+18,2024-02-24,Ovos,CampoVerde,LOTE-9837,Ana Lima,3.2,6.79,Aprovado com Ressalvas
+19,2024-09-28,Frango,AgroLeste,LOTE-6038,Julia Mendes,2.2,7.29,Aprovado
+20,2024-05-02,Frango,FazendaSul,LOTE-2133,Carlos Silva,2.7,5.96,Aprovado com Ressalvas
+21,2024-09-29,Soja,FazendaSul,LOTE-7932,Ana Lima,4.1,7.12,Reprovado
+22,2024-04-18,Leite,FazendaSul,LOTE-8177,Julia Mendes,10.0,6.45,Aprovado
+23,2024-09-21,Carne Bovina,AgroNorte,LOTE-4770,Ana Lima,2.5,4.56,Aprovado
+24,2024-10-28,Soja,AgroNorte,LOTE-6413,Carlos Silva,3.8,7.22,Aprovado
+25,2024-02-06,Leite,FazendaSul,LOTE-8744,Julia Mendes,3.7,4.9,Aprovado
+26,2024-05-04,Carne Bovina,TerraFértil,LOTE-7939,Carlos Silva,2.8,5.79,Aprovado
+27,2024-07-29,Carne Bovina,AgroNorte,LOTE-2790,Carlos Silva,5.2,5.52,Aprovado
+28,2024-05-07,Soja,FazendaSul,LOTE-8579,Julia Mendes,3.1,5.05,Aprovado com Ressalvas
+29,2024-05-07,Frango,TerraFértil,LOTE-1241,Carlos Silva,2.4,7.5,Aprovado com Ressalvas
+30,2024-02-17,Soja,FazendaSul,LOTE-1960,Julia Mendes,5.9,7.09,Reprovado
+31,2024-03-25,Carne Bovina,AgroNorte,LOTE-5673,Pedro Souza,9.4,6.86,Reprovado
+32,2024-08-04,Ovos,AgroLeste,LOTE-1958,Ana Lima,3.5,5.15,Reprovado
+33,2024-10-23,Ovos,AgroLeste,LOTE-9238,Pedro Souza,2.5,6.25,Aprovado
+34,2024-09-28,Soja,AgroNorte,LOTE-2113,Carlos Silva,8.8,4.71,Aprovado com Ressalvas
+35,2024-12-11,Soja,TerraFértil,LOTE-2343,Ana Lima,6.6,4.62,Aprovado
+36,2024-08-02,Ovos,AgroLeste,LOTE-6147,Pedro Souza,9.5,5.11,Aprovado com Ressalvas
+37,2024-05-02,Milho,TerraFértil,LOTE-2188,Pedro Souza,5.7,7.29,Aprovado
+38,2024-01-05,Carne Bovina,AgroLeste,LOTE-5345,Carlos Silva,2.6,5.14,Aprovado com Ressalvas
+39,2024-03-08,Milho,AgroNorte,LOTE-9900,Pedro Souza,4.3,5.81,Aprovado
+40,2024-12-26,Milho,AgroLeste,LOTE-2697,Carlos Silva,7.3,6.16,Aprovado com Ressalvas
+41,2024-03-09,Milho,AgroNorte,LOTE-6617,Ana Lima,4.2,6.31,Aprovado
+42,2024-04-14,Ovos,CampoVerde,LOTE-1832,Julia Mendes,4.0,7.22,Aprovado com Ressalvas
+43,2024-02-17,Ovos,TerraFértil,LOTE-5291,Carlos Silva,2.0,6.81,Aprovado
+44,2024-03-23,Ovos,TerraFértil,LOTE-3442,Julia Mendes,6.5,4.84,Aprovado com Ressalvas
+45,2024-10-06,Frango,CampoVerde,LOTE-6974,Ana Lima,5.4,4.63,Aprovado com Ressalvas
+46,2024-01-21,Milho,FazendaSul,LOTE-7658,Carlos Silva,4.8,6.18,Aprovado
+47,2024-11-13,Ovos,FazendaSul,LOTE-7755,Ana Lima,9.8,6.93,Aprovado
+48,2024-01-13,Soja,CampoVerde,LOTE-2771,Ana Lima,4.1,6.86,Reprovado
+49,2024-07-14,Frango,TerraFértil,LOTE-6000,Ana Lima,8.5,5.88,Aprovado
+50,2024-04-26,Soja,AgroNorte,LOTE-5573,Julia Mendes,4.6,7.09,Aprovado
+51,2024-06-28,Ovos,AgroLeste,LOTE-5279,Pedro Souza,9.5,4.85,Reprovado
+52,2024-04-01,Leite,CampoVerde,LOTE-6139,Carlos Silva,6.8,5.54,Aprovado
+53,2024-08-11,Leite,AgroLeste,LOTE-1727,Julia Mendes,9.2,5.07,Aprovado
+54,2024-12-28,Carne Bovina,AgroNorte,LOTE-6409,Ana Lima,4.9,4.71,Aprovado com Ressalvas
+55,2024-11-15,Milho,AgroNorte,LOTE-5844,Pedro Souza,7.3,5.48,Aprovado
+56,2024-10-10,Soja,FazendaSul,LOTE-5930,Julia Mendes,7.4,7.21,Reprovado
+57,2024-07-26,Leite,AgroNorte,LOTE-6279,Pedro Souza,3.7,6.86,Aprovado
+58,2024-08-26,Carne Bovina,TerraFértil,LOTE-3780,Julia Mendes,8.3,7.38,Aprovado
+59,2024-12-03,Frango,CampoVerde,LOTE-4848,Pedro Souza,2.7,7.36,Aprovado com Ressalvas
+60,2024-12-10,Milho,FazendaSul,LOTE-8784,Ana Lima,2.2,5.23,Aprovado
+61,2024-11-08,Frango,TerraFértil,LOTE-7547,Ana Lima,7.7,5.65,Reprovado
+62,2024-05-04,Soja,AgroNorte,LOTE-9486,Julia Mendes,3.8,6.91,Aprovado
+63,2024-08-25,Frango,AgroLeste,LOTE-9702,Carlos Silva,5.7,6.9,Aprovado
+64,2024-10-13,Leite,CampoVerde,LOTE-3607,Julia Mendes,8.6,6.14,Reprovado
+65,2024-08-31,Carne Bovina,CampoVerde,LOTE-4919,Pedro Souza,8.1,6.06,Aprovado
+66,2024-05-20,Carne Bovina,AgroNorte,LOTE-9849,Ana Lima,4.2,5.46,Aprovado
+67,2024-02-11,Soja,FazendaSul,LOTE-2052,Julia Mendes,7.6,6.62,Aprovado
+68,2024-07-31,Carne Bovina,CampoVerde,LOTE-7883,Julia Mendes,5.3,5.12,Aprovado com Ressalvas
+69,2024-07-18,Leite,AgroNorte,LOTE-5892,Julia Mendes,5.8,7.33,Aprovado com Ressalvas
+70,2024-07-18,Carne Bovina,AgroLeste,LOTE-8956,Ana Lima,5.9,5.32,Aprovado com Ressalvas
+71,2024-01-15,Carne Bovina,CampoVerde,LOTE-9751,Ana Lima,8.7,7.26,Reprovado
+72,2024-01-14,Carne Bovina,AgroLeste,LOTE-8564,Carlos Silva,2.7,5.79,Aprovado com Ressalvas
+73,2024-04-03,Frango,CampoVerde,LOTE-7211,Pedro Souza,3.7,5.48,Reprovado
+74,2024-05-22,Carne Bovina,CampoVerde,LOTE-6733,Julia Mendes,2.2,6.12,Aprovado
+75,2024-04-24,Ovos,AgroNorte,LOTE-1333,Carlos Silva,9.6,5.1,Aprovado
+76,2024-11-14,Soja,FazendaSul,LOTE-4571,Julia Mendes,7.4,6.19,Aprovado
+77,2024-08-26,Ovos,CampoVerde,LOTE-2876,Ana Lima,6.8,7.39,Aprovado
+78,2024-03-24,Milho,AgroNorte,LOTE-7149,Carlos Silva,9.4,6.23,Aprovado com Ressalvas
+79,2024-07-22,Ovos,FazendaSul,LOTE-2983,Ana Lima,2.8,6.82,Aprovado
+80,2024-10-16,Frango,CampoVerde,LOTE-6590,Julia Mendes,7.3,4.71,Aprovado com Ressalvas
+81,2024-01-07,Carne Bovina,TerraFértil,LOTE-8532,Julia Mendes,9.7,6.41,Aprovado
+82,2024-12-28,Soja,TerraFértil,LOTE-8921,Pedro Souza,6.9,7.26,Aprovado
+83,2024-08-26,Carne Bovina,AgroLeste,LOTE-2419,Pedro Souza,8.8,6.99,Aprovado
+84,2024-05-22,Carne Bovina,FazendaSul,LOTE-6325,Julia Mendes,4.7,5.98,Reprovado
+85,2024-04-03,Carne Bovina,FazendaSul,LOTE-5526,Pedro Souza,4.7,7.14,Aprovado
+86,2024-10-11,Frango,AgroLeste,LOTE-4937,Carlos Silva,3.9,5.72,Aprovado
+87,2024-12-19,Carne Bovina,TerraFértil,LOTE-4986,Carlos Silva,2.7,5.16,Reprovado
+88,2024-06-05,Ovos,AgroLeste,LOTE-6419,Julia Mendes,6.4,5.53,Aprovado
+89,2024-06-29,Ovos,TerraFértil,LOTE-4155,Pedro Souza,4.0,4.86,Aprovado
+90,2024-06-10,Frango,AgroLeste,LOTE-9595,Ana Lima,3.7,5.95,Aprovado
+91,2024-11-01,Milho,AgroNorte,LOTE-1231,Pedro Souza,3.8,5.04,Aprovado
+92,2024-12-28,Leite,FazendaSul,LOTE-3068,Carlos Silva,9.8,6.16,Aprovado
+93,2024-11-22,Carne Bovina,AgroNorte,LOTE-4020,Pedro Souza,5.8,5.82,Aprovado
+94,2024-01-27,Milho,TerraFértil,LOTE-1878,Carlos Silva,5.2,4.72,Aprovado
+95,2024-03-18,Soja,AgroLeste,LOTE-7818,Carlos Silva,10.0,4.86,Aprovado
+96,2024-11-06,Leite,AgroLeste,LOTE-8025,Julia Mendes,5.6,5.83,Aprovado
+97,2024-06-05,Leite,AgroLeste,LOTE-4457,Carlos Silva,9.6,5.12,Aprovado
+98,2024-05-15,Ovos,AgroNorte,LOTE-1043,Ana Lima,3.4,4.73,Aprovado
+99,2024-07-28,Carne Bovina,AgroLeste,LOTE-5632,Pedro Souza,2.3,5.36,Reprovado
+100,2024-12-25,Carne Bovina,AgroNorte,LOTE-4241,Pedro Souza,8.3,6.38,Aprovado
+101,2024-08-05,Frango,AgroLeste,LOTE-2169,Ana Lima,9.3,6.98,Aprovado
+102,2024-01-31,Soja,CampoVerde,LOTE-5982,Pedro Souza,5.5,5.91,Aprovado com Ressalvas
+103,2024-12-24,Carne Bovina,CampoVerde,LOTE-8078,Julia Mendes,5.5,6.29,Aprovado com Ressalvas
+104,2024-06-14,Leite,CampoVerde,LOTE-1339,Carlos Silva,3.8,6.52,Aprovado
+105,2024-12-10,Milho,AgroLeste,LOTE-5557,Ana Lima,5.8,6.45,Aprovado
+106,2024-04-02,Leite,TerraFértil,LOTE-6260,Carlos Silva,5.8,5.73,Reprovado
+107,2024-12-09,Frango,FazendaSul,LOTE-7561,Julia Mendes,7.5,5.36,Aprovado
+108,2024-10-08,Frango,TerraFértil,LOTE-7622,Pedro Souza,4.0,4.85,Aprovado
+109,2024-09-20,Frango,AgroLeste,LOTE-9167,Julia Mendes,2.4,6.06,Reprovado
+110,2024-11-16,Carne Bovina,AgroNorte,LOTE-8178,Pedro Souza,6.4,7.28,Aprovado
+111,2024-12-23,Carne Bovina,AgroNorte,LOTE-1224,Ana Lima,7.7,5.43,Aprovado
+112,2024-10-09,Carne Bovina,AgroNorte,LOTE-3522,Carlos Silva,5.7,4.85,Aprovado
+113,2024-09-12,Ovos,CampoVerde,LOTE-8736,Pedro Souza,5.3,5.95,Aprovado com Ressalvas
+114,2024-05-04,Carne Bovina,AgroLeste,LOTE-3236,Julia Mendes,3.5,6.3,Aprovado
+115,2024-02-05,Milho,TerraFértil,LOTE-5891,Pedro Souza,8.6,5.35,Aprovado
+116,2024-10-27,Leite,TerraFértil,LOTE-9903,Julia Mendes,6.3,5.54,Aprovado
+117,2024-07-12,Carne Bovina,CampoVerde,LOTE-7730,Ana Lima,6.6,5.2,Aprovado
+118,2024-01-23,Milho,TerraFértil,LOTE-3492,Julia Mendes,9.9,6.88,Reprovado
+119,2024-09-10,Frango,FazendaSul,LOTE-8213,Pedro Souza,9.0,7.12,Aprovado com Ressalvas
+120,2024-02-21,Leite,TerraFértil,LOTE-3529,Ana Lima,5.3,6.46,Aprovado
+121,2024-02-08,Carne Bovina,CampoVerde,LOTE-9742,Julia Mendes,7.2,7.06,Aprovado
+122,2024-07-13,Milho,TerraFértil,LOTE-5708,Carlos Silva,6.9,5.2,Aprovado com Ressalvas
+123,2024-04-26,Ovos,AgroNorte,LOTE-2646,Carlos Silva,8.1,6.61,Reprovado
+124,2024-08-15,Soja,CampoVerde,LOTE-6873,Carlos Silva,4.6,4.67,Aprovado
+125,2024-07-10,Carne Bovina,FazendaSul,LOTE-3785,Julia Mendes,6.5,6.88,Aprovado
+126,2024-03-30,Frango,AgroLeste,LOTE-4804,Ana Lima,6.0,6.25,Reprovado
+127,2024-08-24,Ovos,CampoVerde,LOTE-8622,Pedro Souza,7.3,7.2,Reprovado
+128,2024-05-27,Ovos,AgroLeste,LOTE-5901,Carlos Silva,5.5,5.54,Aprovado
+129,2024-11-23,Carne Bovina,CampoVerde,LOTE-8916,Pedro Souza,3.6,5.65,Reprovado
+130,2024-02-24,Soja,TerraFértil,LOTE-5837,Pedro Souza,6.6,7.48,Aprovado com Ressalvas
+131,2024-01-12,Ovos,TerraFértil,LOTE-1803,Carlos Silva,6.5,6.56,Aprovado
+132,2024-11-06,Ovos,TerraFértil,LOTE-4115,Ana Lima,6.9,5.56,Aprovado
+133,2024-11-13,Milho,FazendaSul,LOTE-6977,Carlos Silva,4.5,5.82,Aprovado
+134,2024-03-08,Frango,CampoVerde,LOTE-9837,Julia Mendes,3.4,4.9,Aprovado
+135,2024-07-06,Leite,AgroLeste,LOTE-8894,Ana Lima,4.1,6.97,Aprovado
+136,2024-05-31,Ovos,CampoVerde,LOTE-4696,Julia Mendes,9.7,4.92,Aprovado
+137,2024-12-12,Ovos,TerraFértil,LOTE-5332,Pedro Souza,2.7,5.68,Aprovado com Ressalvas
+138,2024-10-01,Frango,TerraFértil,LOTE-7086,Pedro Souza,6.7,6.97,Aprovado
+139,2024-02-25,Ovos,FazendaSul,LOTE-6374,Carlos Silva,7.0,7.33,Reprovado
+140,2024-11-08,Soja,AgroNorte,LOTE-1742,Pedro Souza,7.2,4.85,Reprovado
+141,2024-01-20,Milho,TerraFértil,LOTE-7367,Carlos Silva,3.9,6.11,Aprovado
+142,2024-08-20,Milho,AgroLeste,LOTE-9017,Ana Lima,9.1,6.46,Reprovado
+143,2024-11-11,Carne Bovina,CampoVerde,LOTE-4868,Pedro Souza,3.7,5.83,Aprovado
+144,2024-07-04,Frango,CampoVerde,LOTE-3001,Pedro Souza,2.5,5.33,Aprovado com Ressalvas
+145,2024-08-20,Frango,FazendaSul,LOTE-3063,Carlos Silva,2.4,5.5,Aprovado com Ressalvas
+146,2024-10-16,Soja,AgroNorte,LOTE-4817,Ana Lima,6.7,6.94,Aprovado com Ressalvas
+147,2024-06-17,Soja,AgroLeste,LOTE-3129,Pedro Souza,8.9,4.93,Aprovado
+148,2024-10-03,Milho,FazendaSul,LOTE-4898,Carlos Silva,3.1,5.57,Aprovado
+149,2024-10-28,Milho,AgroNorte,LOTE-9619,Pedro Souza,2.4,6.73,Aprovado
+150,2024-02-28,Ovos,AgroNorte,LOTE-2786,Julia Mendes,8.2,6.04,Reprovado
+151,2024-08-19,Leite,FazendaSul,LOTE-9543,Carlos Silva,7.8,7.23,Aprovado com Ressalvas
+152,2024-06-03,Carne Bovina,AgroNorte,LOTE-2768,Julia Mendes,8.8,5.78,Aprovado
+153,2024-09-08,Ovos,TerraFértil,LOTE-3067,Carlos Silva,4.6,4.95,Aprovado
+154,2024-05-20,Leite,AgroLeste,LOTE-5831,Pedro Souza,5.0,6.29,Aprovado com Ressalvas
+155,2024-08-20,Leite,AgroLeste,LOTE-4522,Carlos Silva,8.3,4.84,Reprovado
+156,2024-08-08,Carne Bovina,FazendaSul,LOTE-2557,Pedro Souza,8.6,5.7,Reprovado
+157,2024-06-09,Carne Bovina,CampoVerde,LOTE-8770,Pedro Souza,9.6,6.56,Aprovado
+158,2024-02-04,Frango,AgroNorte,LOTE-3131,Julia Mendes,2.8,6.72,Aprovado
+159,2024-10-11,Frango,AgroLeste,LOTE-7929,Pedro Souza,7.4,5.73,Aprovado com Ressalvas
+160,2024-01-27,Milho,AgroLeste,LOTE-3535,Pedro Souza,2.8,6.02,Aprovado
+161,2024-12-02,Carne Bovina,FazendaSul,LOTE-5564,Pedro Souza,8.8,5.6,Aprovado
+162,2024-10-20,Soja,TerraFértil,LOTE-5381,Carlos Silva,6.9,6.47,Aprovado com Ressalvas
+163,2024-01-15,Soja,CampoVerde,LOTE-3347,Pedro Souza,4.8,5.04,Aprovado
+164,2024-10-16,Ovos,TerraFértil,LOTE-2503,Ana Lima,7.9,7.42,Aprovado
+165,2024-09-28,Soja,TerraFértil,LOTE-6314,Julia Mendes,4.7,5.61,Reprovado
+166,2024-10-17,Leite,AgroNorte,LOTE-2336,Ana Lima,3.3,6.35,Aprovado
+167,2024-05-19,Carne Bovina,TerraFértil,LOTE-9394,Julia Mendes,5.3,5.15,Reprovado
+168,2024-02-28,Milho,TerraFértil,LOTE-9633,Pedro Souza,7.4,6.28,Aprovado
+169,2024-12-07,Milho,AgroNorte,LOTE-4349,Julia Mendes,9.9,4.66,Aprovado
+170,2024-06-03,Soja,FazendaSul,LOTE-8055,Pedro Souza,4.6,4.52,Aprovado
+171,2024-03-30,Soja,TerraFértil,LOTE-6802,Ana Lima,6.0,7.0,Aprovado com Ressalvas
+172,2024-02-06,Carne Bovina,AgroNorte,LOTE-6129,Carlos Silva,5.7,4.73,Reprovado
+173,2024-10-21,Carne Bovina,AgroLeste,LOTE-6321,Julia Mendes,4.3,5.72,Reprovado
+174,2024-03-28,Leite,TerraFértil,LOTE-8138,Carlos Silva,5.5,4.82,Aprovado
+175,2024-10-28,Carne Bovina,AgroLeste,LOTE-4630,Julia Mendes,9.0,6.74,Aprovado
+176,2024-06-19,Soja,AgroNorte,LOTE-6724,Carlos Silva,6.2,5.08,Aprovado com Ressalvas
+177,2024-06-28,Ovos,FazendaSul,LOTE-3504,Carlos Silva,3.2,5.09,Aprovado
+178,2024-12-01,Frango,FazendaSul,LOTE-8354,Julia Mendes,8.0,6.78,Reprovado
+179,2024-12-14,Leite,AgroLeste,LOTE-8245,Pedro Souza,3.2,4.7,Aprovado
+180,2024-11-19,Milho,CampoVerde,LOTE-8565,Carlos Silva,4.8,4.72,Aprovado com Ressalvas
+181,2024-08-19,Frango,AgroNorte,LOTE-2479,Pedro Souza,2.6,7.09,Aprovado
+182,2024-11-10,Leite,AgroLeste,LOTE-1672,Julia Mendes,6.6,7.36,Reprovado
+183,2024-08-18,Leite,FazendaSul,LOTE-8381,Julia Mendes,6.0,7.37,Aprovado
+184,2024-02-22,Milho,AgroNorte,LOTE-8199,Ana Lima,2.3,6.62,Aprovado com Ressalvas
+185,2024-09-25,Leite,AgroLeste,LOTE-7697,Pedro Souza,5.0,5.35,Aprovado
+186,2024-06-22,Ovos,AgroLeste,LOTE-7333,Pedro Souza,2.5,4.78,Aprovado
+187,2024-05-25,Milho,AgroLeste,LOTE-6731,Pedro Souza,2.7,6.49,Aprovado
+188,2024-06-07,Ovos,TerraFértil,LOTE-6381,Carlos Silva,4.5,5.63,Aprovado
+189,2024-03-06,Ovos,AgroLeste,LOTE-6060,Julia Mendes,6.1,4.55,Aprovado
+190,2024-04-02,Soja,CampoVerde,LOTE-2264,Ana Lima,3.8,4.91,Reprovado
+191,2024-05-31,Frango,AgroLeste,LOTE-3147,Carlos Silva,7.3,7.13,Aprovado com Ressalvas
+192,2024-11-01,Carne Bovina,FazendaSul,LOTE-3712,Ana Lima,8.7,6.81,Aprovado
+193,2024-08-12,Frango,TerraFértil,LOTE-8355,Ana Lima,9.8,6.33,Aprovado
+194,2024-04-29,Leite,FazendaSul,LOTE-8218,Julia Mendes,9.2,5.08,Aprovado
+195,2024-08-24,Milho,TerraFértil,LOTE-3267,Julia Mendes,9.7,6.95,Aprovado com Ressalvas
+196,2024-05-08,Frango,TerraFértil,LOTE-3042,Carlos Silva,7.7,6.05,Aprovado
+197,2024-05-25,Frango,FazendaSul,LOTE-8167,Julia Mendes,9.2,4.94,Aprovado
+198,2024-02-16,Soja,TerraFértil,LOTE-7126,Carlos Silva,5.3,5.69,Aprovado
+199,2024-04-30,Carne Bovina,AgroNorte,LOTE-6493,Ana Lima,2.2,7.29,Aprovado
+200,2024-03-15,Soja,AgroNorte,LOTE-8685,Julia Mendes,7.6,4.92,Aprovado
